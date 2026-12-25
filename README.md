@@ -86,6 +86,8 @@ Median 7.55s, range 4.18-8.06s for non-blank images. The blank-image asymmetry i
 - Vision's OCR/classification is deliberately narrow (text + scene labels) rather than open-ended visual understanding -- it can't answer "what's weird about this photo," only describe what it detected.
 - Latency is real and measured, not hidden (median 3.5s native, 7.5s vision) -- fine for "describe this" on demand, not yet fast enough for continuous narration.
 
+If this helped you, starring the repo is the easiest way to help others find it.
+
 ## License
 
 MIT
